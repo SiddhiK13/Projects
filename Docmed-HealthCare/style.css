@@ -1,0 +1,892 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.site .logo {
+    height: 50px;
+    width: auto;
+}
+
+
+.menu {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+.ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #666;
+    font-family: 'Times New Roman', serif;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+.ul li a:hover,
+.ul li a.home {
+    color: blue; 
+}
+
+.button{
+    color: white;
+    background-color: skyblue;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+}
+
+.logo{
+    height: 45px;
+    width: auto;
+}
+
+.image {
+    background-image: url(../Images/banner.png.png);
+    height: 100vh;
+    background-size: cover;
+    background-position: center left;
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+    margin-top: 70px;
+}
+
+.content {
+    max-width: 450px;
+}
+
+.content h1 {
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    margin-right: 40px;
+}
+
+.content h1 span {
+    font-weight: bold;
+    color: black;
+}
+
+.content p {
+    font-size: 18px;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.content button {
+    background-color: dodgerblue;
+    border: none;
+    padding: 15px 25px;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.services {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    text-align: center;
+}
+
+.card {
+    flex: 1;
+    padding: 40px 20px;
+    background: skyblue; 
+    color: white;       
+}
+
+.icon img {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.card button {
+    background: transparent;
+    border: 1px solid white; 
+    padding: 12px 25px;
+    color: white;            
+    font-size: 14px;
+    border-radius: 5px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 10%;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.images {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    max-width: 380px;
+}
+
+.images img {
+    width: 85%;
+    position: relative;
+    z-index: 1;
+}
+
+.images img.second {
+    width: 85%;
+    position: absolute;
+    bottom: -60px;
+    left: 200px; 
+    background: white;
+    z-index: 2;
+}
+
+.container .content {
+    flex: 1;
+    max-width: 520px;
+    margin-left: 200px;
+}
+
+.container .content h3 {
+    color: black; 
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    border-bottom: 2px solid dodgerblue;
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+.container .content h2 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.3;
+}
+
+.container .content p {
+    line-height: 1.8;
+    color: dimgray; 
+    margin-bottom: 20px;
+}
+
+.container .content ul {
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.container .content ul li {
+    margin-bottom: 14px;
+    padding-left: 30px;
+    position: relative;
+    font-size: 17px;
+    font-weight: 500;
+    color: dimgray;
+}
+
+.btn {
+    display: inline-block;
+    background: dodgerblue;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.departments {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: whitesmoke;
+}
+
+.departments h1 {
+    font-size: 32px;
+    color: black;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: gray;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.dept-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin:  auto;
+}
+
+.dept-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.dept-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.dept-card h2 {
+    font-size: 20px;
+    margin: 15px 0 5px;
+}
+
+.dept-card p {
+    font-size: 20px;
+    color: gray;
+    margin: 0 15px 10px;
+}
+
+.dept-card a {
+    text-decoration: none;
+    color: dodgerblue;
+    font-weight: bold;
+}
+
+.section5 {
+    background: url('../Images/section5.png');
+    background-repeat: no-repeat;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background-color: black;
+}
+
+.section5 h1 {
+    font-size: 50px;
+}
+
+.section5 p {
+    max-width: 700px;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.section5 h4 {
+    margin-top: 15px;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.section6 {
+    display: flex;
+    justify-content: center;
+    background: rgb(223, 237, 243);
+    padding: 15px;
+    gap: 10px;
+}
+
+.section6-box {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    background: white;
+}
+
+.section6-box.active {
+    background: white;
+}
+
+.section7-details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 10%;
+    gap: 20px;
+}
+
+.section7-left {
+    flex: 1;
+}
+
+.section7-left .icon {
+    background: dodgerblue;
+    padding: 15px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.section7-left .icon img {
+    width: 45px;
+    height: 45px;
+}
+
+.section7-left h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.section7-left p {
+    color: gray;
+    line-height: 1.5;
+}
+
+.section7-right img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.doctors {
+    text-align: center;
+    padding: 50px 10%;
+    background: white;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.doctor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.doctor-card {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.doctor-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.doctor-card h3 {
+    margin: 5px 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.doctor-card p {
+    color: gray;
+    font-size: 20px;
+}
+
+.emergency-appointment {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 300px;
+}
+
+.box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    text-align: center;
+}
+
+.bg-img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.box .content {
+    position: relative;
+    z-index: 1;
+    color: black;
+    padding: 40px;
+}
+
+.box .content h2 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.box .content p {
+    margin-bottom: 20px;
+}
+
+.box .btn {
+    display: inline-block;
+    border: 2px solid white;
+    padding: 10px 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: black;
+    color: white;
+    padding: 50px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin:  auto;
+}
+
+.footer-about .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.footer-about .logo img {
+    width: 80px;
+}
+
+.footer-about p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: dimgray;
+}
+
+.social-icons img {
+    width: 35px;
+    height: 35px;
+    background-color: darkgrey;
+    border-radius: 5px;
+    margin-right: 10px;
+    padding: 6px;
+}
+
+.footer-links h3, .footer-address h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links ul li {
+    margin: 8px 0;
+}
+
+.footer-links ul li a {
+    text-decoration: none;
+    color: whitesmoke;
+    font-size: 14px;
+}
+
+.footer-links ul li a:hover {
+    color: white;
+}
+
+.footer-address p {
+    font-size: 14px;
+    margin: 5px 0;
+    color: whitesmoke;
+}
+
+
+
+@media (max-width: 1024px) {
+    .content h1 {
+        font-size: 50px;
+    }
+    
+    .container {
+        padding: 60px 5%;
+        gap: 60px;
+    }
+    
+    .container .content {
+        margin-left: 100px;
+    }
+    
+    .images img.second {
+        left: 150px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px 15px;
+    }
+    
+    .ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+    
+    .menu {
+        display: block;
+    }
+    
+    .button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+    
+    .image {
+        padding-left: 40px;
+        height: 80vh;
+    }
+    
+    .content h1 {
+        font-size: 40px;
+        margin-right: 20px;
+    }
+    
+    .content p {
+        font-size: 16px;
+    }
+    
+    .services {
+        flex-direction: column;
+    }
+    
+    .card {
+        padding: 30px 20px;
+    }
+    
+    .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+        padding: 50px 5%;
+    }
+    
+    .container .content {
+        margin-left: 0;
+        max-width: 100%;
+    }
+    
+    .images {
+        max-width: 100%;
+        align-items: center;
+    }
+    
+    .images img.second {
+        position: static;
+        width: 75%;
+        margin-top: -40px;
+        left: auto;
+    }
+    
+    .dept-container {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+    
+    .section5 h1 {
+        font-size: 40px;
+    }
+    
+    .section5 p {
+        font-size: 16px;
+        padding: 0 20px;
+    }
+    
+    .section6 {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .section7-details {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 5%;
+    }
+    
+    .section7-left .icon {
+        margin: 0 auto 15px;
+    }
+    
+    .doctor-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    
+    .emergency-appointment {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-container {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .navbar {
+        padding: 8px 10px;
+    }
+    
+    .logo {
+        height: 35px;
+    }
+    
+    .site {
+        font-size: 24px;
+    }
+    
+    .button {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+    
+    .image {
+        padding-left: 20px;
+        height: 70vh;
+    }
+    
+    .content {
+        max-width: 90%;
+    }
+    
+    .content h1 {
+        font-size: 32px;
+        margin-right: 10px;
+    }
+    
+    .content p {
+        font-size: 14px;
+    }
+    
+    .content button {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+    
+    .card {
+        padding: 25px 15px;
+    }
+    
+    .card h2 {
+        font-size: 20px;
+    }
+    
+    .card p {
+        font-size: 14px;
+    }
+    
+    .card button {
+        padding: 10px 20px;
+        font-size: 12px;
+    }
+    
+    .icon img {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .container {
+        padding: 40px 15px;
+    }
+    
+    .container .content h2 {
+        font-size: 28px;
+    }
+    
+    .container .content h3 {
+        font-size: 16px;
+    }
+    
+    .container .content p {
+        font-size: 14px;
+    }
+    
+    .container .content ul li {
+        font-size: 14px;
+    }
+    
+    .btn {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+    
+    .departments {
+        padding: 40px 15px;
+    }
+    
+    .departments h1 {
+        font-size: 28px;
+    }
+    
+    .dept-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .dept-card p {
+        font-size: 16px;
+    }
+    
+    .section5 {
+        height: 300px;
+        padding: 20px 15px;
+    }
+    
+    .section5 h1 {
+        font-size: 30px;
+    }
+    
+    .section5 p {
+        font-size: 14px;
+    }
+    
+    .section6-box {
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    .section7-details {
+        padding: 30px 15px;
+    }
+    
+    .section7-left h2 {
+        font-size: 1.2rem;
+    }
+    
+    .doctors {
+        padding: 40px 15px;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .doctor-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .doctor-card p {
+        font-size: 16px;
+    }
+    
+    .box .content {
+        padding: 20px;
+    }
+    
+    .box .content h2 {
+        font-size: 18px;
+    }
+    
+    .box .content p {
+        font-size: 14px;
+    }
+    
+    .footer {
+        padding: 40px 15px;
+    }
+    
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+
+@media (max-width: 320px) {
+    .content h1 {
+        font-size: 24px;
+    }
+    
+    .content p {
+        font-size: 12px;
+    }
+    
+    .card h2 {
+        font-size: 18px;
+    }
+    
+    .card p {
+        font-size: 12px;
+    }
+    
+    .departments h1 {
+        font-size: 22px;
+    }
+    
+    .section5 h1 {
+        font-size: 22px;
+    }
+    
+    .container .content h2 {
+        font-size: 22px;
+    }
+    
+    .section-title {
+        font-size: 1.2rem;
+    }
+}
